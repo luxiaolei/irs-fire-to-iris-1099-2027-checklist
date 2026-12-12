@@ -113,4 +113,4 @@ Target ERPs and payroll systems include PeopleSoft, Microsoft Dynamics GP, Quick
 
 Run `Pub 1220` control-total checks, `Pub 5717` 54-column conversion, `<= 250`-row CSV chunking, and `Pub 4557` WISP audit manifests locally in browser RAM without uploading payee PII:
 
-[https://audit.intellifin.org/iris1099/](https://audit.intellifin.org/iris1099/)
+[https://wisebase.si/iris1099/](https://wisebase.si/iris1099/)
